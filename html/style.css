@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#bg {
+    position: absolute;
+    width: 605px;
+    height: 435px;
+}
+
+.field {
+    position: absolute;
+    font-size: 14px;
+    color: red; /* zum Testen */
+}
+
+
+#buttons {
+    position: fixed;
+    bottom: 40px;
+    text-align: center;
+}
+@media print {
+    #buttons { display: none; }
+}
+.field {
+    position: absolute;
+    font-size: 14px;
+    color: red;
+    background: rgba(0,0,255,0.2);
+}
+/* Skalierungs-Container */
+#scaleWrapper {
+    transform: scale(1.5); /* <- HIER kannst du Größe ändern */
+    transform-origin: center center;
+}
+
